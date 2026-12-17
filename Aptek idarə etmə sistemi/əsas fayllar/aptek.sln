@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aptek", "aptek.csproj", "{FBF498B1-A34C-4E62-A4AD-997540DA8903}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBF498B1-A34C-4E62-A4AD-997540DA8903}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBF498B1-A34C-4E62-A4AD-997540DA8903}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBF498B1-A34C-4E62-A4AD-997540DA8903}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBF498B1-A34C-4E62-A4AD-997540DA8903}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E02C65F2-A6B1-4CC6-A852-01582107C632}
+	EndGlobalSection
+EndGlobal
